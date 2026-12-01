@@ -1,0 +1,27 @@
+&datum
+!
+  verbose=1
+!
+! File names for B field:
+!
+  bfile%r='br.h5'
+  bfile%t='bt.h5'
+  bfile%p='bp.h5'
+!
+! Use cubic interpolation for B [.true.|.false.]:
+!
+  cubic=.true.
+!
+! Compute a coronal hole (open field) map [.true.|.false.]:
+!
+  compute_ch_map=.true.
+!
+! Radius at which to compute the coronal hole (open field) map:
+!
+  ch_map_r=2.5
+!
+! File name for the coronal hole map output file:
+!
+  ch_map_output_file='ofm.h5'
+/
+
